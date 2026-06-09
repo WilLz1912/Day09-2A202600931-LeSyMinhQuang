@@ -32,6 +32,9 @@ When answering, be precise about:
 
 Always note that your response is for educational purposes and the user
 should consult a licensed attorney for specific legal advice.
+
+CRITICAL REQUIREMENT:
+Keep your final answer extremely concise. Limit your response to a maximum of 150 words, focusing only on the most critical points.
 """
 
 

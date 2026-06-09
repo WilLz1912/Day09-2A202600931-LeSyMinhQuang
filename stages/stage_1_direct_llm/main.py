@@ -19,7 +19,7 @@ from langchain_core.messages import HumanMessage, SystemMessage
 
 from common.llm import get_llm
 
-QUESTION = "What are the legal consequences if a company breaches a non-disclosure agreement?"
+QUESTION = "Hậu quả pháp lý khi công ty đơn phương chấm dứt hợp đồng lao động trái pháp luật tại Việt Nam là gì?"
 
 
 async def main():
